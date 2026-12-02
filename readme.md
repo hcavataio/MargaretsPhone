@@ -7,6 +7,12 @@ A simple, easy-to-read phone for Margaret, who loves calling family and friends 
 - **"Are you sure?" steps** before calling or sending a photo
 - **Back and Home buttons on every screen**, so she can't get lost
 
+## Try it
+
+Open the live phone in any browser (works on a real phone too): **https://hcavataio.github.io/MargaretsPhone/**
+
+The whole app is one file, `index.html`, so GitHub Pages serves it as-is. To change the people, appointments, messages or photos, edit the *Sample content* section near the top of the script in `index.html`.
+
 ## Features
 
 - **Call:** tap a name, confirm, and call. Speaker button and a big End call button.
@@ -26,6 +32,6 @@ The `design/` folder holds the prototype screens from Claude's Design canvas:
 | `PeopleFirst.dc.html`, `PeopleFirstPerson.dc.html` | Option B: people first (static screens). |
 | `canvas.json` | How the screens are laid out on the canvas. |
 
-These files run inside the Design canvas, not on their own in a browser. Live prototype: https://claude.ai/artifact/4sYR2tgQZFPFCiaXCpoiec
+These files run inside the Design canvas, not on their own in a browser (`index.html` is the standalone version of Option C). Design canvas: https://claude.ai/artifact/4sYR2tgQZFPFCiaXCpoiec
 
 Names, appointments, messages and photos are sample content.
